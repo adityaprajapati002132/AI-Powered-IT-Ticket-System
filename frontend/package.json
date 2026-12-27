@@ -1,0 +1,22 @@
+{
+  "name": "ai-powered-it-ticket-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^7.3.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

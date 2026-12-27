@@ -1,0 +1,62 @@
+AI-Powered IT Ticket Management System
+
+GitHub aur Render par upload karne ke liye DEPLOY.md kholo.
+Fresh folder use karo. Pehle se chal rahe local folder ko upload mat karo.
+GitHub par render.yaml aur manage.py seedhe repository root mein dikhne chahiye.
+Render Blueprint ke liye Neon URL aur naya ADMIN_PASSWORD chahiye.
+Hosted admin username deskadmin hai. Password GitHub ya chat mein mat daalo.
+Local tickets automatic online transfer nahi hote.
+
+Windows par is copy ko locally chalane ke liye START-WINDOWS.bat kholo.
+First run mein terminal par apna local demo password type karo aur Enter dabao.
+Typing hidden rahegi. 10 ya zyada characters chahiye.
+Local username admin, agent ya customer hai. Online account alag hai.
+
+Project kya karta hai?
+
+Maan lo ek employee ka laptop charge nahi ho raha. Employee Customer role se
+New request kholta hai. Subject aur description ke basis par app category
+aur priority suggest karta hai. Agent request review karke ticket open karta
+hai, customer se chat karta hai aur problem solve hone par Resolved select
+karke Save changes karta hai. Admin sabhi tickets dekh sakta hai aur unhe
+dusre agent ko assign kar sakta hai.
+
+Demo try karo
+
+Customer > New request
+Subject     Urgent laptop battery issue
+Description Laptop charger is broken, cannot work.
+Prediction  Hardware / High
+
+Submit karne ke baad REQ number note karo. Sidebar ke neeche sign out karo.
+Agent > Requests > apni request > Accept & open ticket > Suggest reply.
+Draft padhkar Send dabao. Status badlo aur Save changes dabao.
+Customer se login karke Tickets mein reply dekho.
+Admin ke Overview mein graph aur Team mein agent ka workload dekho.
+
+Interview ke liye 4 useful sawaal
+
+1. AI kahan use hua?
+   Category suggest karne ke liye local Naive Bayes classifier hai. Ismein
+   chhoti English vocabulary use hui hai. Priority rules se set hoti hai.
+   Gemini optional hai. Default reply suggestion ek template hai.
+
+2. Agar do agents ek request ko accept karein toh kya hoga?
+   Server database transaction aur version check use karta hai. Pehla
+   update save hone ke baad doosra purani version se overwrite nahi kar sakta.
+
+3. Customer doosre user ka ticket kyun nahi dekh sakta?
+   Django har API request par login aur ticket ownership check karta hai.
+   Sirf frontend par buttons hide karna kaafi nahi hota.
+
+4. SLA kya hai?
+   Response aur resolution ke liye time limit. Example mein High priority
+   ticket ka pehla reply 2 ghante aur resolution 12 ghante mein due hota hai.
+
+Apna contribution kaise add karo?
+
+desk/triage.py mein apne examples add karo. Phir desk/tests.py mein normal,
+urgent aur confusing requests ke tests likho. Teams ke liye automatic
+routing ya Hindi-English classification bhi add kar sakte ho. Resume mein
+sirf jo khud implement aur verify kiya hai wahi mention karo. README.md
+mein reference repo ka link aur technical details diye hain.
