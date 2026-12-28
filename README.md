@@ -1,4 +1,5 @@
 # AI-Powered IT Ticket Management System
+[![Live Demo](https://img.shields.io/badge/Live_Demo-08775F?style=for-the-badge&logo=render&logoColor=white)](https://ai-it-helpdesk-yq73.onrender.com)
 
 AI-Powered IT Ticket Management System lets a customer report an IT issue and follow it through support review, assignment, conversation and resolution. The dashboard reports ticket activity, categories, workload and missed deadlines. The hosted version starts with a new PostgreSQL database, one private administrator and five knowledge base articles.
 
