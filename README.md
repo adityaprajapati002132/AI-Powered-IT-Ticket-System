@@ -4,8 +4,6 @@ AI-Powered IT Ticket Management System lets a customer report an IT issue and fo
 
 **[Follow the GitHub and Render deployment guide](DEPLOY.md)**
 
-This is an independent educational implementation inspired by the publicly documented workflow in [Anjali Patharla’s AI Ticket Management System](https://github.com/anjalipatharla/AI-Ticket-Management-System). It has its own interface, code, data model, endpoints and classifier. It is a portfolio demo intended for synthetic data. It has no affiliation with Infosys.
-
 ## Start on Windows
 
 1. Install Python 3.12 from [python.org](https://www.python.org/downloads/). Enable the PATH option if offered.
